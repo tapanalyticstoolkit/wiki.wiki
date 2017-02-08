@@ -10,8 +10,8 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | Model Scoring | **model-scoring-java:** |  
 | Scoring Pipelines | **scoring-pipelines:** |  
 | Jupyter Examples | **spark-tk-jupyter:** |  
-| DAAL | **daal-tk:** daal-tl library. 
- **daal-utils:** Extensions to Intel DAAL library. 
- **daal-parcel:** Parcel files for installing daal-tk on CDH using Cloud Manager. |  
+| DAAL | **daal-tk:** daal-tl library. |  
+|      | **daal-utils:** Extensions to Intel DAAL library. |  
+|      | **daal-parcel:** Parcel files for installing daal-tk on CDH using Cloud Manager. |  
 | common | **tap-root:** Common maven pom files for other repos. |  
 

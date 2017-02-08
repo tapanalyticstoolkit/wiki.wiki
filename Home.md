@@ -1,4 +1,4 @@
-The TAP Analytics Toolkit (ATK) does something for someone. So it's a good thing.
+The TAP Analytics Toolkit (ATK) is an SDK that democratizes Machine Learning and Deep Learning for data scientists by doing something unique and exciting. So it's a good thing.
 
 The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolkit](https://github.com/tapanalyticstoolkit).
 

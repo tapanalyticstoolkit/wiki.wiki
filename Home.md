@@ -3,7 +3,6 @@ The TAP Analytics Toolkit (ATK) does something for someone. So it's a good thing
 The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolkit](https://github.com/tapanalyticstoolkit).
 
 ##Summary of Repos
---------------------  
 | Area | Repo Description |  
 --------------------  
 | Spark-tk | **spark-tk:** Spark-tk library  |  
@@ -13,5 +12,5 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 |      | **daal-utils:**  |  
 |      | **daal-parcel:**  |  
 | common | **tap-root:**  |  
---------------------  
+
 

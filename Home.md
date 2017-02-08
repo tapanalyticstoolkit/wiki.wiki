@@ -5,7 +5,7 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 ##Repo Summary  
 | Area | Description |  
 | ------ | -------------- |  
-| Spark-tk | **spark-tk:** An analytics library format that enhances the Spark experience by providing a rich, easy-to-use API for Python and Scala. It supports Machine Learning capabilities and other operations, for example, working with DICOM images. [https://github.com/tapanalyticstoolkit/spark-tk](https://github.com/tapanalyticstoolkit/spark-tk) |  
+| Spark-tk | **spark-tk:** An analytics library format that enhances the Spark experience by providing a rich, easy-to-use API for Python and Scala. The library supports Machine Learning capabilities and other operations, for example, working with DICOM images. [https://github.com/tapanalyticstoolkit/spark-tk](https://github.com/tapanalyticstoolkit/spark-tk) |  
 | Models | **model-archiver:** Model ARchive (MAR) format and interface for exchanging models and the code to access them between data analytics frameworks. [https://github.com/tapanalyticstoolkit/modelarchiver](https://github.com/tapanalyticstoolkit/modelarchiver) |  
 | Model Scoring | **model-scoring-java:** Model Scoring Engine that supports Spark-tk and daal-tk models. [https://github.com/tapanalyticstoolkit/model-scoring-java](https://github.com/tapanalyticstoolkit/model-scoring-java) |  
 | Scoring Pipelines | **scoring-pipelines:** Scoring Pipeline that supports data transformations and submits models to the Scoring Engine. [https://github.com/tapanalyticstoolkit/scoring-pipelines](https://github.com/tapanalyticstoolkit/scoring-pipelines)|  

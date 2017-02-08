@@ -5,7 +5,7 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 ##Summary of Repos  
 
 | Area | Repo Description |  
---------------------  
++ ------ + -------------- +  
 | Spark-tk | **spark-tk:** Spark-tk library  |  
 | Models | **model-archiver:**  |  
 | Jupyter | **spark-tk-jupyter:**  |  

@@ -9,10 +9,10 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | Models | **model-archiver:** |  
 | Model Scoring | **model-scoring-java:** Model Scoring Engine that supports Spark-tk and daal-tk models. [https://github.com/tapanalyticstoolkit/model-scoring-java](https://github.com/tapanalyticstoolkit/model-scoring-java) |  
 | Scoring Pipelines | **scoring-pipelines:** Scoring Pipeline that supports data transformations and submits models to the Scoring Engine. [https://github.com/tapanalyticstoolkit/scoring-pipelines](https://github.com/tapanalyticstoolkit/scoring-pipelines)|  
+| DAAL | **daal-tk:** daal-tk library. [https://github.com/tapanalyticstoolkit/daal-tk](https://github.com/tapanalyticstoolkit/daal-tk) |  
+|      | **daal-utils:** Extensions to Intel DAAL library. [https://github.com/tapanalyticstoolkit/daal-utils](https://github.com/tapanalyticstoolkit/daal-utils)  |  
+|      | **daal-parcel:** Parcel files for installing daal-tk on CDH using Cloud Manager. [https://github.com/tapanalyticstoolkit/daal-parcel](https://github.com/tapanalyticstoolkit/daal-parcel) |
 | Jupyter Examples | **spark-tk-jupyter:** TBD. []()|  
-| DAAL | **daal-tk:** daal-tk library. []() |  
-|      | **daal-utils:** Extensions to Intel DAAL library. []()  |  
-|      | **daal-parcel:** Parcel files for installing daal-tk on CDH using Cloud Manager. []() |
 | TensorFlow | **tensor-flow-connector:** |    
 | common | **tap-root:** Common maven pom files for other repos. [https://github.com/tapanalyticstoolkit/tap-root](https://github.com/tapanalyticstoolkit/tap-root) |  
 

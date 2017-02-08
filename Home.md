@@ -12,7 +12,7 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | DAAL | **daal-tk:** daal-tk library. [https://github.com/tapanalyticstoolkit/daal-tk](https://github.com/tapanalyticstoolkit/daal-tk) |  
 |      | **daal-utils:** Extensions to Intel DAAL library. [https://github.com/tapanalyticstoolkit/daal-utils](https://github.com/tapanalyticstoolkit/daal-utils)  |  
 |      | **daal-parcel:** Parcel files for installing daal-tk on CDH using Cloud Manager. [https://github.com/tapanalyticstoolkit/daal-parcel](https://github.com/tapanalyticstoolkit/daal-parcel) |
-| Jupyter Examples | **spark-tk-jupyter:** TBD. []()|  
-| TensorFlow | **tensor-flow-connector:** |    
+| Jupyter Examples | **spark-tk-jupyter:** TBD. [https://github.com/tapanalyticstoolkit/spark-tk-jupyter](https://github.com/tapanalyticstoolkit/spark-tk-jupyter)|  
+| TensorFlow | **tensor-flow-connector:** [https://github.com/tapanalyticstoolkit/spark-tensorflow-connector](https://github.com/tapanalyticstoolkit/spark-tensorflow-connector)|    
 | common | **tap-root:** Common maven pom files for other repos. [https://github.com/tapanalyticstoolkit/tap-root](https://github.com/tapanalyticstoolkit/tap-root) |  
 

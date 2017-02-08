@@ -7,6 +7,8 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | ------ | -------------- |  
 | Spark-tk | **spark-tk:** Spark-tk library  |  
 | Models | **model-archiver:**  |  
+| Model Scoring | **model-scoring-java:**  |  
+| Scoring Pipelines | **scoring-pipelines:**  |  
 | Jupyter | **spark-tk-jupyter:**  |  
 | DAAL | **daal-tk:**  |  
 |      | **daal-utils:**  |  

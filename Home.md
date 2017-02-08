@@ -2,8 +2,8 @@ The TAP Analytics Toolkit (ATK) is an SDK that democratizes Machine Learning and
 
 The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolkit](https://github.com/tapanalyticstoolkit).
 
-##Summary of Repos  
-| Area | Repo Description |  
+##Repo Summary  
+| Area | Description |  
 | ------ | -------------- |  
 | Spark-tk | **spark-tk:** Spark-tk library. |  
 | Models | **model-archiver:** |  

@@ -1,4 +1,4 @@
-The TAP Analytics Toolkit (ATK) is an SDK that make Machine Learning and Deep Learning tools broadly available for data scientists working on big data.  
+The TAP Analytics Toolkit (ATK) is an SDK that makes Machine Learning and Deep Learning tools broadly available to data scientists working with big data.  
  
 The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolkit](https://github.com/tapanalyticstoolkit).
 

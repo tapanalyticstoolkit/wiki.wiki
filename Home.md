@@ -14,6 +14,6 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | Scoring Pipelines | **scoring-pipelines:** Creates Scoring Pipelines that perform ETL data transformations before submitting records to a Scoring Engine. <br>[https://github.com/tapanalyticstoolkit/scoring-pipelines](https://github.com/tapanalyticstoolkit/scoring-pipelines)|  
 | Jupyter Examples | **spark-tk-jupyter:** Docker image for Spark-tk in a Jupyter notebook. <br>[https://github.com/tapanalyticstoolkit/spark-tk-jupyter](https://github.com/tapanalyticstoolkit/spark-tk-jupyter)|  
 | TensorFlow | **tensor-flow-connector:** A library for loading and storing TensorFlow records with Apache Spark. <br> [https://github.com/tapanalyticstoolkit/spark-tensorflow-connector](https://github.com/tapanalyticstoolkit/spark-tensorflow-connector)|  
-| tensorsets| Third-party resource to manage TensorFlow training clusters running in Kubernetes. <br>[https://github.com/tapanalyticstoolkit/tensorsets](https://github.com/tapanalyticstoolkit/tensorsets) | 
+|      | Third-party resource to manage TensorFlow training clusters running in Kubernetes. <br>[https://github.com/tapanalyticstoolkit/tensorsets](https://github.com/tapanalyticstoolkit/tensorsets) | 
 | common | **tap-root:** Common maven pom files for other repos. <br>[https://github.com/tapanalyticstoolkit/tap-root](https://github.com/tapanalyticstoolkit/tap-root) |  
 

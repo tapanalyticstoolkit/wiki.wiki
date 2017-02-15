@@ -5,7 +5,7 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 ##Repo Summary  
 | Area | Description |  
 | ------ | -------------- |  
-| Analytics | **spark-tk:** An analytics library that enhances the Spark experience by providing a rich, easy-to-use API for Python and Scala. The library supports Machine Learning capabilities and other operations, for example, working with DICOM images. <br>[https://github.com/tapanalyticstoolkit/spark-tk](https://github.com/tapanalyticstoolkit/spark-tk) |  
+| Analytics | **spark-tk:** Analytics library that enhances the Spark experience by providing a rich, easy-to-use API for Python and Scala. The library supports Machine Learning capabilities and other operations, for example, working with DICOM images. <br>[https://github.com/tapanalyticstoolkit/spark-tk](https://github.com/tapanalyticstoolkit/spark-tk) |  
 |      | **daal-tk:** DAAL(DAAL link) models for Spark-tk library. Used along with Spark-tk frames, which provide an API for creating and manipulating frames of data. <br>[https://github.com/tapanalyticstoolkit/daal-tk](https://github.com/tapanalyticstoolkit/daal-tk) |  
 |      | **daal-utils:** C library for linking DAAL to daal-tk. <br>[https://github.com/tapanalyticstoolkit/daal-utils](https://github.com/tapanalyticstoolkit/daal-utils)  |  
 |      | **daal-parcel:** Parcel package files for installing daal-tk on CDH using Cloud Manager. <br>[https://github.com/tapanalyticstoolkit/daal-parcel](https://github.com/tapanalyticstoolkit/daal-parcel) |

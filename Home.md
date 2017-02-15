@@ -15,5 +15,5 @@ The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolki
 | Jupyter Examples | **spark-tk-jupyter:** Docker image for Spark-tk in a Jupyter notebook. <br>[https://github.com/tapanalyticstoolkit/spark-tk-jupyter](https://github.com/tapanalyticstoolkit/spark-tk-jupyter)|  
 | TensorFlow | **tensor-flow-connector:** A library for loading and storing TensorFlow records with Apache Spark. <br> [https://github.com/tapanalyticstoolkit/spark-tensorflow-connector](https://github.com/tapanalyticstoolkit/spark-tensorflow-connector)|  
 |      | Third-party resource to manage TensorFlow training clusters running in Kubernetes. <br>[https://github.com/tapanalyticstoolkit/tensorsets](https://github.com/tapanalyticstoolkit/tensorsets) | 
-| common | **tap-root:** Common maven pom files for other repos. <br>[https://github.com/tapanalyticstoolkit/tap-root](https://github.com/tapanalyticstoolkit/tap-root) |  
+| common | **tap-root:** Maven parent pom file for the other repos. <br>[https://github.com/tapanalyticstoolkit/tap-root](https://github.com/tapanalyticstoolkit/tap-root) |  
 

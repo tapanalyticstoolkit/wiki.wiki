@@ -1,3 +1,5 @@
+EOL Notice, all projects under this organization will no longer be available after Jan 15, 2022 and will not be supported with any additional functional, security, or other updates. All versions are provided as is. Intel recommends that all users uninstall and discontinue use as soon as possible. 
+
 The TAP Analytics Toolkit (ATK) is an open-source SDK that makes Machine Learning and Deep Learning tools broadly available to data scientists working with big data.  
  
 The TAP ATK GitHub project is located at: [https://github.com/tapanalyticstoolkit](https://github.com/tapanalyticstoolkit).
